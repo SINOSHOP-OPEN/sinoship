@@ -1,12 +1,27 @@
 <!-- SINOSHOP SYSTEM STRIP:BEGIN -->
+<!-- OFFICIAL DOMAINS:BEGIN -->
+<table align="center">
+<tr>
+<td><b>🌊 官方域名 / Official domains</b></td>
+<td>权威主域 / Root domain: sinoshop.org</td>
+<td><a href="https://open.sinoshop.org">技术开源站 / Open site</a></td>
+<td><a href="https://ou.sinoshop.org">善乐生 AI 开放学堂 / AI Open University</a></td>
+<td><a href="https://www.sinosft.com">历史品牌入口 / Legacy brand entry</a> → <a href="https://open.sinoshop.org">open.sinoshop.org</a></td>
+</tr>
+<tr>
+<td colspan="5"><b>本仓库 / This repository:</b> <code>ship.sinoshop.org</code> · 代码仓入口 / Repo entries: <a href="https://sft.sinoshop.org">sft</a> · <a href="https://port.sinoshop.org">port</a> · <a href="https://ship.sinoshop.org">ship</a></td>
+</tr>
+</table>
+<!-- OFFICIAL DOMAINS:END -->
+
 <table align="center">
 <tr>
 <td><b>🌊 SINOSHOP 星系</b></td>
 <td><a href="https://gitee.com/sinoshop/sinoshop-hub">星系导航</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/">官网</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/evidence/index.html">验证证据</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/datasets/index.html">数据集总览</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/whitepaper.html">技术白皮书</a></td>
+<td><a href="https://open.sinoshop.org/">官网</a></td>
+<td><a href="https://open.sinoshop.org/docs/evidence/index.html">验证证据</a></td>
+<td><a href="https://open.sinoshop.org/docs/datasets/index.html">数据集总览</a></td>
+<td><a href="https://open.sinoshop.org/whitepaper.html">技术白皮书</a></td>
 </tr>
 </table>
 <!-- SINOSHOP SYSTEM STRIP:END -->
@@ -14,7 +29,7 @@
 <div align="center">
 
 
-> 🌊 [SINOSHOP 技术导航中枢](https://gitee.com/sinoshop/sinoshop-hub) · [综合讨论](https://gitee.com/sinoshop/sinoshop-hub/issues) · 🌐 [SINOPORT 官网展示页](https://sinoshop-open.github.io/webpage/) · 💻 [SINOPORT 主仓库](https://gitee.com/sinoshop/SinoPORT) · 🐙 [GitHub 镜像组织](https://github.com/SINOSHOP-OPEN)
+> 🌊 [SINOSHOP 技术导航中枢](https://gitee.com/sinoshop/sinoshop-hub) · [综合讨论](https://gitee.com/sinoshop/sinoshop-hub/issues) · 🌐 [SINOPORT 官网展示页](https://open.sinoshop.org/) · 💻 [SINOPORT 主仓库](https://gitee.com/sinoshop/SinoPORT) · 🐙 [GitHub 镜像组织](https://github.com/SINOSHOP-OPEN)
 <img src="docs/assets/sinoship-concept.jpg" alt="SINOSHIP · Ship & Marine Mobile Equipment Platform · concept art" width="100%">
 
 <br><br>
@@ -36,7 +51,7 @@
 
 ### 🌐 星系导航 · STAR NAVIGATION
 
-**🌐 [SINOPORT 官网展示页](https://sinoshop-open.github.io/webpage/) ｜ 💻 [SINOPORT 主仓库](https://gitee.com/sinoshop/SinoPORT) ｜ 🐙 [GitHub 镜像组织](https://github.com/SINOSHOP-OPEN)**
+**🌐 [SINOPORT 官网展示页](https://open.sinoshop.org/) ｜ 💻 [SINOPORT 主仓库](https://gitee.com/sinoshop/SinoPORT) ｜ 🐙 [GitHub 镜像组织](https://github.com/SINOSHOP-OPEN)**
 
 </div>
 
