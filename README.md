@@ -1,167 +1,144 @@
 <!-- SINOSHOP SYSTEM STRIP:BEGIN -->
+<!-- OFFICIAL DOMAINS:BEGIN -->
+<table align="center">
+<tr>
+<td><b>🌊 官方域名 / Official domains</b></td>
+<td>权威主域 / Root domain: sinoshop.org</td>
+<td><a href="https://open.sinoshop.org">技术开源站 / Open site</a></td>
+<td><a href="https://ou.sinoshop.org">善乐生 AI 开放学堂 / AI Open University</a></td>
+<td><a href="https://www.sinosft.com">历史品牌入口 / Legacy brand entry</a> → <a href="https://open.sinoshop.org">open.sinoshop.org</a></td>
+</tr>
+<tr>
+<td colspan="5"><b>本仓库 / This repository:</b> <code>ship.sinoshop.org</code> · 代码仓入口 / Repo entries: <a href="https://sft.sinoshop.org">sft</a> · <a href="https://port.sinoshop.org">port</a> · <a href="https://ship.sinoshop.org">ship</a></td>
+</tr>
+</table>
+<!-- OFFICIAL DOMAINS:END -->
+
 <table align="center">
 <tr>
 <td><b>🌊 SINOSHOP 星系</b></td>
 <td><a href="https://gitee.com/sinoshop/sinoshop-hub">星系导航</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/">官网</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/evidence/index.html">验证证据</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/docs/datasets/index.html">数据集总览</a></td>
-<td><a href="https://sinoshop-open.github.io/webpage/whitepaper.html">技术白皮书</a></td>
+<td><a href="https://open.sinoshop.org/">官网</a></td>
+<td><a href="https://open.sinoshop.org/docs/evidence/index.html">验证证据</a></td>
+<td><a href="https://open.sinoshop.org/docs/datasets/index.html">数据集总览</a></td>
+<td><a href="https://open.sinoshop.org/whitepaper.html">技术白皮书</a></td>
 </tr>
 </table>
 <!-- SINOSHOP SYSTEM STRIP:END -->
 <!-- STAR:HERO:START -->
 <div align="center">
 
-<img src="docs/assets/sinoship-concept.jpg" alt="SINOSHIP · 船舶与海上移动装备 · 概念图" width="100%">
+
+> 🌊 [SINOSHOP 技术导航中枢](https://gitee.com/sinoshop/sinoshop-hub) · [综合讨论](https://gitee.com/sinoshop/sinoshop-hub/issues) · 🌐 [SINOPORT 官网展示页](https://open.sinoshop.org/) · 💻 [SINOPORT 主仓库](https://gitee.com/sinoshop/SinoPORT) · 🐙 [GitHub 镜像组织](https://github.com/SINOSHOP-OPEN)
+<img src="docs/assets/sinoship-concept.jpg" alt="SINOSHIP · Ship & Marine Mobile Equipment Platform · concept art" width="100%">
 
 <br><br>
 
-# SINOSHIP — 船舶与海上移动运输装备平台
+# SINOSHIP — Ship & Marine Mobile Equipment Platform
 
-### SINOSHOP 海洋城市仿真实验 · 数字共建者生态计划 · 应用层
-
-<br>
-
-> **观天之道，执天之行，三盗既宜，三才既安。**
-> **碳基硅基共舞** —— 海生电，电养船，船搭桥，桥造城，城惠民，众生安。
+### SINOSHOP marine city simulation & digital co-creation ecosystem · Application layer
 
 <br>
 
-<code>🚢 船舶装备</code> &nbsp; <code>🧊 极地运输</code> &nbsp; <code>🏗️ 海上移动工程</code> &nbsp; <code>Apache-2.0</code> &nbsp; 
+> **Observe Nature's Order, Align with Ocean's Rhythm.**
+> **Carbon-based and silicon-based life in chorus** —— Sea Generates Power → Power Sustains Ships → Ships Bridge Cities → Cities Benefit People → Harmony for All Beings.
+
+<br>
+
+<code>🚢 Marine Equipment</code> &nbsp; <code>🧊 Polar Transport</code> &nbsp; <code>🏗️ Mobile Engineering</code> &nbsp; <code>Apache-2.0</code> &nbsp; 
 
 <br>
 
 ### 🌐 星系导航 · STAR NAVIGATION
 
-**🌐 [SINOPORT 官网展示页](https://sinoshop-open.github.io/webpage/) ｜ 💻 [SINOPORT 主仓库](https://gitee.com/sinoshop/SinoPORT) ｜ 🐙 [GitHub 镜像组织](https://github.com/SINOSHOP-OPEN)**
+**🌐 [SINOPORT 官网展示页](https://open.sinoshop.org/) ｜ 💻 [SINOPORT 主仓库](https://gitee.com/sinoshop/SinoPORT) ｜ 🐙 [GitHub 镜像组织](https://github.com/SINOSHOP-OPEN)**
 
 </div>
 
 <!-- STAR:HERO:END -->
 
- 🌊 [SINOSHOP 技术导航中枢](https://gitee.com/sinoshop/sinoshop-hub) · [综合讨论](https://gitee.com/sinoshop/sinoshop-hub/issues) · 本仓库状态：🟢 活跃
-SINOSHIP — 船舶与海上移动运输装备平台
+# SINOSHIP — Ship & Marine Mobile Equipment Platform
 
-> **观天之道，执天之行，三盗既宜，三才既安。**
->
-> **Observe Nature's Order, Align with Ocean's Rhythm.**
-> **Three exchanges held in balance, the Three Talents rest secure.**
+**Ship Design and Shipping Open-Source Infrastructure**
+
+> *Observe Nature's Order, Align with Ocean's Rhythm. Three exchanges held in balance, the Three Talents rest secure.*
 
 ---
 
-## 🌊 品牌定位
+## 🌊 Brand Positioning
 
-SINOSHIP 是 SINOSHOP 海洋城市仿真实验·数字共建者生态计划的应用层，专注于船舶、极地运输、海上移动装备的工程实现。
+SINOSHIP is the application-layer project within the SINOSHOP marine city simulation and digital co-creation ecosystem, focusing on the engineering realization of ships, polar transport, and mobile marine equipment.
 
-**一句话定位：** 船舶与海上移动装备工程应用层
+**One-Line Positioning**: *Ship and Marine Mobile Equipment Engineering Application Layer*
 
-**工程信念：**
-> 海生电，电养船，船搭桥，桥造城，城惠民，众生安。
->
-> Ocean yields power; power sustains ships; ships form bridges; bridges build cities; cities benefit humanity; all dwell in security.
+**Engineering Creed**:
 
----
-
-## 🏗️ 技术定位
-
-SINOSHIP 在 SINOSHOP 生态中的角色：
-
-| 层级 | 项目 | 职责 |
-|:---:|:---|:---|
-| 理论层 | **SINOSFT** | 数学内核、形式化验证、基础设施标准 |
-| 平台层 | **SINOSHOP** | 固定/半固定海洋基础设施系统平台 |
-| 装备层 | **SINOSHIP** | 船舶与海上移动运输装备（含极地氢能） |
+> *Sea Generates Power → Power Sustains Ships → Ships Bridge Cities → Cities Benefit People → Aerospace for All → Harmony for All Beings.*
 
 ---
 
-## 🚢 核心功能
+## 🏗️ Technical Positioning
 
-[保留您原有的技术内容...]
+SINOSHIP's role within the SINOSHOP ecosystem:
 
----
-
-## 📜 开源许可证
-
-本项目的开源许可证：**Apache License 2.0**
-
-要求衍生作品保留 SINOSHOP 版权声明与品牌哲学表述。
+| Layer | Project | Responsibility |
+| :--- | :--- | :--- |
+| **Theory** | SINOSFT | Mathematical kernel, formal verification, infrastructure standards |
+| **Platform** | SINOSHOP | Fixed/semi-fixed marine infrastructure systems |
+| **Equipment** | **SINOSHIP** | Ships and mobile marine equipment (including polar hydrogen energy) |
 
 ---
 
-## 🤝 贡献指南
+## 🚢 Core Capabilities
 
-欢迎提交 Issue 和 Pull Request。
+[Retain your original technical content here]
 
 ---
 
-> **贞忠昭日月，惠民播春秋。**
->
-> **Steadfast loyalty glowing like the sun and moon;**
-> **Benevolence nourishing the tide of time.**
-# SINOSHIP - 船舶与航运开源项目
+## 📜 Open Source License
 
-## 项目简介
+This project is licensed under the **Apache License 2.0**.
 
-SINOSHIP 是一个面向船舶设计与航运领域的开源基础设施项目，提供船舶建模、仿真与优化工具。
+Derivative works must retain the SINOSHOP copyright notice and brand philosophy statement.
 
-## 🧬 技术来源与体系
+---
 
-本仓库是 **SINOSHOP** 海洋空间智能生态母体的一部分，为“船舶与航运”维度提供基础设施工具。
+## 🤝 Contributing
 
-- **顶层规范与母体仓库**：[SINOSHOP-OS](https://gitee.com/sinoshop/sinoshop-os) 定义了 SLFS (Super Large Floating Structure) 核心架构与物理基准（135m×27m，五层载荷抵消体系）。
-- **理论基础**：[SINOSFT](https://gitee.com/sinoshop/sinosft) 提供悬浮隧道基础设施的数学公理与数值仿真标准。
-- **相关应用实例**：基于 SLFS 架构的极地氢能仿真验证平台 [sinoshop-openice](https://gitee.com/SINOSHIP/sinoshop-openice)。
+Issues and Pull Requests are welcome.
 
-## 技术栈
+> *Steadfast loyalty glowing like the sun and moon; Benevolence nourishing the tide of time.*
 
-- Python 3.8+
-- unittest (测试框架)
+---
 
-## 快速开始
+## 📌 Project Overview
 
-### 克隆项目
+SINOSHIP is an open-source infrastructure project for ship design and shipping, providing ship modeling, simulation, and optimization tools.
 
+---
+
+## 🧬 Technology Source & Architecture
+
+This repository is part of the SINOSHOP marine space intelligent ecological matrix, providing infrastructure tools for the "Ships and Shipping" dimension.
+
+- **Top-Level Specification**: [SINOSHOP-OS](https://gitee.com/sinoshop/sinoshop-os) defines the SLFS (Super Large Floating Structure) core architecture and physical baseline (135m × 27m, five-layer load cancellation system)
+- **Theoretical Foundation**: [SINOSFT](https://gitee.com/sinoshop/sinosft) provides the mathematical axioms and numerical simulation standards for Submerged Floating Tunnel infrastructure
+- **Related Application**: [sinoshop-openice](https://gitee.com/SINOSHIP/sinoshop-openice) — a polar hydrogen energy simulation and verification platform based on the SLFS architecture
+
+---
+
+## 🛠️ Technology Stack
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Python 3.8+** | Primary development language |
+| **unittest** | Testing framework |
+
+---
+
+## 🚀 Quick Start
+
+### Clone the Repository
 ```bash
-git clone https://gitee.com/SINOSHIP/sinoship.git
+git clone https://github.com/SINOSHOP-OPEN/Sinoship.git
 cd sinoship
-```
-
-### 安装依赖
-
-```bash
-pip install -r requirements.txt
-```
-
-### 运行示例
-
-```bash
-python main.py
-```
-
-## 许可证
-
-本项目采用 MIT 许可证。详见 [LICENSE](LICENSE) 文件。
-
-## 参与贡献
-
-欢迎通过 Issue 或 Pull Request 参与贡献。请确保代码风格一致，并包含相应的测试用例。
-
----
----
-
-## 📬 联系方式
-
-🌊 **SINOSHOP** — 自浮式智能海洋城市运营平台  
-基于悬浮隧道（SFT）核心技术，构建自浮式·智能·网络化·海洋城市·运营平台。
-
-🏠 **项目主页**：[https://sinoshop-open.github.io/webpage/](https://sinoshop-open.github.io/webpage/)  
-📂 **开源仓库**：[https://gitee.com/sinoshop/sinoshop-os](https://gitee.com/sinoshop/sinoshop-os)  
-- **GitHub 国际镜像**：[SINOSHOP-OPEN](https://github.com/SINOSHOP-OPEN)
-📧 **联系邮箱**：standards@sinoshop.org
-
-> 🌊观天之道，执天之行，造福人民。  
-> 🌊 **海生电、电养船、船搭桥、桥造城、城惠民、航天海、众生安。**
-> ✨ **贞忠昭日月，惠民播春秋。**
-
----
