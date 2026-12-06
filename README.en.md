@@ -1,5 +1,7 @@
 # SINOSHIP
 
+> 🎓 **AI Open University / 善乐生 AI 开放学堂**: [ou.sinoshop.org](https://ou.sinoshop.org) — ask the AI engineer, open courses and FAQ 108.
+
 #### Description
 {**When you're done, you can delete the content in this README and update the file with details for others getting started with your repository**}
 
